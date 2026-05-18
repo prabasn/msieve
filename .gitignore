@@ -1,0 +1,10 @@
+*.o
+*.qo
+*.no
+*.a
+*.ptx
+msieve
+msieve.exe
+msieve.log
+msieve.dat
+msieve.fb
